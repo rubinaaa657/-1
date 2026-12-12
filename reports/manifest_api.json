@@ -1,0 +1,16 @@
+{
+  "source": "https://rawg.io",
+  "collected_at": "2026-12-12T16:20:37",
+  "script": "src/collect_api.py",
+  "genres": [
+    "action",
+    "rpg",
+    "strategy",
+    "puzzle",
+    "racing"
+  ],
+  "pages": 0,
+  "records": 0,
+  "fields": [],
+  "rate_limit": "20 000 запросов в месяц по документации, пауза 1.0 с"
+}
