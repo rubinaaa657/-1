@@ -1,0 +1,22 @@
+{
+  "source": "https://itch.io*",
+  "collected_at": "2026-12-16T17:24:36",
+  "script": "src/parse_html.py",
+  "genres": [
+    "action",
+    "rpg",
+    "strategy",
+    "puzzle",
+    "racing"
+  ],
+  "pages": 0,
+  "records": 0,
+  "fields": [
+    "title",
+    "url",
+    "target_genre",
+    "price",
+    "short_text",
+    "cover_url"
+  ]
+}
